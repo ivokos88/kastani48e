@@ -1,0 +1,56 @@
+{
+ "title": "Kastani 48e",
+ "subtitle": "Tartu, Kastani tn 48e",
+ "model": "house.glb",
+ "site": {
+  "lest97E": 659032.18,
+  "lest97N": 6473092.0,
+  "groundSizeM": 600,
+  "rotationDeg": 311,
+  "modelPosition": [
+   -3.31,
+   0,
+   27.75
+  ]
+ },
+ "storeys": [
+  {
+   "key": "Vundament",
+   "label": "Vundament",
+   "elev": -1.2
+  },
+  {
+   "key": "1.korrus",
+   "label": "1. korrus",
+   "elev": 0.0
+  },
+  {
+   "key": "2.korrus",
+   "label": "2. korrus",
+   "elev": 3.2
+  },
+  {
+   "key": "3.korrus",
+   "label": "3. korrus",
+   "elev": 6.4
+  },
+  {
+   "key": "4.korrus",
+   "label": "4. korrus",
+   "elev": 9.6
+  },
+  {
+   "key": "4a.korrus",
+   "label": "4a. korrus",
+   "elev": 12.8
+  },
+  {
+   "key": "Viies korrus",
+   "label": "Katus / 5. korrus",
+   "elev": 15.45
+  }
+ ],
+ "gallery": [],
+ "neighbours": "naabrid.glb",
+ "ortho": "media/ortofoto.jpg"
+}
